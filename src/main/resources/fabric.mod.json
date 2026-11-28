@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "itemspin",
+  "version": "${version}",
+  "name": "Item Spin - Item Spin Prototype",
+  "description": "A client-side first-person held-item spin animation prototype for Fabric 1.21.8.",
+  "authors": ["Raimu"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.raimu.itemspin.ItemSpinClient"]
+  },
+  "mixins": [
+    {
+      "config": "itemspin.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
